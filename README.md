@@ -1,6 +1,6 @@
-# Image Processing Algorithms (Python & NumPy)
+# Image Processing Algorithms (Python, OpenCV & NumPy)
 
-Bu depo, görüntü işleme alanında temel ve ileri düzey algoritmaların Python ve NumPy kullanılarak uygulandığı kapsamlı bir çalışma koleksiyonudur. Her klasör, görüntü işleme literatüründe önemli bir kavrama veya metoda karşılık gelir ve tüm kodlar eğitim, akademik araştırma ve uygulama geliştirme süreçlerine uygun olacak şekilde düzenlenmiştir.
+Bu depo, görüntü işleme alanında temel ve ileri düzey algoritmaların Python, OpenCV ve NumPy kullanılarak uygulandığı kapsamlı bir çalışma koleksiyonudur. Her klasör, görüntü işleme literatüründe önemli bir kavrama veya metoda karşılık gelir ve tüm kodlar eğitim, akademik araştırma ve uygulama geliştirme süreçlerine uygun olacak şekilde düzenlenmiştir.
 
 Depodaki amaç; görüntü işleme konularını hem teorik hem pratik olarak anlamak, her bir algoritmanın çalışma mantığını adım adım görmek, görüntü manipülasyonunun temel yapı taşlarını öğrenmek ve gelecekteki üst seviye projeler için güçlü bir temel oluşturmaktır.
 
@@ -11,7 +11,7 @@ Depodaki amaç; görüntü işleme konularını hem teorik hem pratik olarak anl
 Bu çalışmanın genel hedefleri şunlardır:
 
 - **Görüntü işleme prensiplerini uygulamalı şekilde öğrenmek**
-- **Python ve NumPy ile düşük seviyeli görüntü manipülasyonlarını gerçekleştirmek**
+- **Python, OpenCV ve NumPy ile görüntü manipülasyonlarını gerçekleştirmek**
 - Filtreleme, dönüşüm, histogram işlemleri, kenar tespiti, segmentasyon ve morfolojik işlemler gibi konuların algoritmik mantığını kavramak
 - Her klasörün kendi içerisinde bağımsız bir örnek sunması sayesinde modüler bir öğrenme ve geliştirme ortamı oluşturmak
 - Ders, laboratuvar, proje veya araştırma çalışmaları için doğrudan kullanılabilir kaynak hazırlamak
@@ -22,15 +22,10 @@ Bu depo; bilgisayar mühendisliği öğrencileri, görüntü işleme ile ilgilen
 
 ## 2. Kullanılan Teknolojiler
 
-Projede sadece çekirdek kütüphaneler kullanılmıştır:
-
 - **Python 3.x**
-- **NumPy**
-- (Bazı klasörlerde) Matplotlib – yalnızca görselleştirme amaçlı
-- Standart Python dosya okuma/yazma işlemleri
-
-OpenCV gibi gelişmiş kütüphaneler kasıtlı olarak kullanılmamıştır.  
-Bu sayede algoritmalar tamamen **sıfırdan** uygulanmış, böylece öğrenme odaklı bir yapı sağlanmıştır.
+- **OpenCV** – görüntü okuma/yazma, görüntüleme ve görüntü işleme fonksiyonları
+- **NumPy** – piksel ve matris işlemleri
+- (Bazı klasörlerde) Matplotlib – görselleştirme amaçlı
 
 ---
 
@@ -110,3 +105,12 @@ Projeyi kendi bilgisayarında çalıştırmak için:
 ### Depoyu klonla:
 ```bash
 git clone https://github.com/Mehmetkoyuncull/image-processing.git
+```
+
+### Gerekli kütüphaneleri kur:
+```bash
+pip install opencv-python numpy matplotlib
+```
+
+### İstediğin klasördeki Python dosyasını çalıştır:
+Her klasör kendi örnek görselini içerir; ilgili klasöre girip o konunun `.py` dosyasını çalıştırman yeterli.
